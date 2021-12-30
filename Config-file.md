@@ -86,9 +86,13 @@ Plik `emiter.conf` jest w formacie JSON.
     }
 }
 ```
-## Podstawowe ustawienia (root)
+## Opis ustawień
 
 > **DISCLAIMER**: Niektóre ustawienia w pliku zostały pominięte. Są to ustawienia nieznaczące dla aktualnej wersji Emitera i pozostawione dla wsparcia starszych wersji
+
+
+### Podstawowe ustawienia (root)
+Podstawowe ustawienia - ścieżki do kluczowych plików/katalogów i URLe.
 
 Niektóre ustawienia należy zostawić nienaruszone, gdy Emiter pracuje w kontenerze (patrz kolumna *Wrażliwe dla konenera*).
 
@@ -99,8 +103,30 @@ Niektóre ustawienia należy zostawić nienaruszone, gdy Emiter pracuje w konten
 *path_schedules* | Ścieżka, w której Emiter przechowuje tymczasowe dane (cache ramówki z API) | Str | |
 *path_auditions* | Ścieżka, w której Emiter przechowuje katalogi audycji (archiwum, powtórki, puszki). **Tu znajduje się najwięcej danych! Zapewnij odpowiednio duży rozmiar dysku** | Str | |
 *path_temp_records* | Ścieżka, w której Emiter przechowuje cache nagrań audio | Str | Tak |
+*path_spy* | Ścieżka, w której Emiter przechowuje nagrania ze szpiega. | Str | |
 *path_liquidsoap_bin* | Ścieżka do pliku wykonywalnego liquidsoapa. Standardowo dla instalacji z OPAM to `/home/<user>/.opam/4.08.0/bin/liquidsoap`. | Str | Tak |
 *url_program_api* | URL do pobierania zapytań API ramówki. | Str | |
 
+### Konfiuracja wejścia ze studia
+
+Emiter używa jednego wejścia ze studia do wszystkich audycji na żywo. Ustawienia w configu serwera należy ustawić również po stronie klienta.
+
+**Klucz**|**Opis**|**Typ**|
+--|--|--|
+*input_studio_user* | User (zwykle *source* | Str |
+*input_studio_password* | Hasło | Str |
+
+### Konfiguracja wyjścia Icecast2
+Domyślnym wyjściem Emitera jest serwer Icecast2. System domyślnie generuje 2 streamy - mp3 i ogg.
+
+**Klucz**|**Opis**|**Typ**|
+--|--|--|
+*output_prefix* | Prefix mountpountu. Mountpointy będą się nazywać `/<prefix>mp3` i `/<prefix>ogg` | Str |
+*output_host* | IP/URL serwera Icecast2. W przypadku, gdy serwer Icecast pracuje na tej samej maszynie należy wpisać `localhost` lub `127.0.0.1` (dla pracy na natywnym OSie) i `172.17.0.1` dla pracy w kontenerze (jeśli standardowe ustawienia networku w Dockerze). | Str |
+*output_port" | Port serwera Icecast2. Domyślnie `8000`. | Str (**nie int**) |
+*output_password" | Hasło źródeł Icecast2. | Str |
+*output_name" | Nazwa źródła (*Stream name*) Icecast2. | Str |
+*output_password" | Opis źródła (*Stream Description*) Icecast2. | Str |
+*output_url" | *Stream URL* Icecast2. | Str |
 
 
