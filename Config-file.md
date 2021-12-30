@@ -123,10 +123,10 @@ Domyślnym wyjściem Emitera jest serwer Icecast2. System domyślnie generuje 2 
 --|--|--|
 *output_prefix* | Prefix mountpountu. Mountpointy będą się nazywać `/<prefix>mp3` i `/<prefix>ogg` | Str |
 *output_host* | IP/URL serwera Icecast2. W przypadku, gdy serwer Icecast pracuje na tej samej maszynie należy wpisać `localhost` lub `127.0.0.1` (dla pracy na natywnym OSie) i `172.17.0.1` dla pracy w kontenerze (jeśli standardowe ustawienia networku w Dockerze). | Str |
-*output_port" | Port serwera Icecast2. Domyślnie `8000`. | Str (**nie int**) |
-*output_password" | Hasło źródeł Icecast2. | Str |
-*output_name" | Nazwa źródła (*Stream name*) Icecast2. | Str |
-*output_password" | Opis źródła (*Stream Description*) Icecast2. | Str |
-*output_url" | *Stream URL* Icecast2. | Str |
+*output_port* | Port serwera Icecast2. Domyślnie `8000`. | Str (**nie int**) |
+*output_password* | Hasło źródeł Icecast2. | Str |
+*output_name* | Nazwa źródła (*Stream name*) Icecast2. | Str |
+*output_password* | Opis źródła (*Stream Description*) Icecast2. | Str |
+*output_url* | *Stream URL* Icecast2. | Str |
 
 
