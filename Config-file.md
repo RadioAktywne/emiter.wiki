@@ -93,7 +93,7 @@ Plik `emiter.conf` jest w formacie JSON.
 Niektóre ustawienia należy zostawić nienaruszone, gdy Emiter pracuje w kontenerze (patrz kolumna *Wrażliwe dla konenera*).
 
 **Klucz**|**Opis**|**Typ**|
---|--|--|
+--|--|--|--|
 *home_path* | Ścieżka do podstawowej instalacji Emitera. W tym pliku znajduje się m.in. *emiter.py* | Str | Tak |
 *path_playlists* | Ścieżka, w której Emiter przechowuje tymczasowe dane (bufory playlist) | Str | |
 *path_schedules* | Ścieżka, w której Emiter przechowuje tymczasowe dane (cache ramówki z API) | Str | |
