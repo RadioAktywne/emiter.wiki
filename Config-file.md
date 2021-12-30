@@ -88,6 +88,19 @@ Plik `emiter.conf` jest w formacie JSON.
 ```
 ## Podstawowe ustawienia (root)
 
-> DISCLAIMER: Niektóre ustawienia w pliku zostały pominięte. Są to ustawienia nieznaczące dla aktualnej wersji Emitera i pozostawione dla wsparcia starszych wersji
+> **DISCLAIMER**: Niektóre ustawienia w pliku zostały pominięte. Są to ustawienia nieznaczące dla aktualnej wersji Emitera i pozostawione dla wsparcia starszych wersji
+
+Niektóre ustawienia należy zostawić nienaruszone, gdy Emiter pracuje w kontenerze (patrz kolumna *Wrażliwe dla konenera*).
+
+**Klucz**|**Opis**|**Typ**|
+--|--|--|
+*home_path* | Ścieżka do podstawowej instalacji Emitera. W tym pliku znajduje się m.in. *emiter.py* | Str | Tak |
+*path_playlists* | Ścieżka, w której Emiter przechowuje tymczasowe dane (bufory playlist) | Str | |
+*path_schedules* | Ścieżka, w której Emiter przechowuje tymczasowe dane (cache ramówki z API) | Str | |
+*path_auditions* | Ścieżka, w której Emiter przechowuje katalogi audycji (archiwum, powtórki, puszki). **Tu znajduje się najwięcej danych! Zapewnij odpowiednio duży rozmiar dysku** | Str | |
+*path_temp_records* | Ścieżka, w której Emiter przechowuje cache nagrań audio | Str | Tak |
+*path_liquidsoap_bin* | Ścieżka do pliku wykonywalnego liquidsoapa. Standardowo dla instalacji z OPAM to `/home/<user>/.opam/4.08.0/bin/liquidsoap`. | Str | Tak |
+*url_program_api* | URL do pobierania zapytań API ramówki. | Str | |
+
 
 
