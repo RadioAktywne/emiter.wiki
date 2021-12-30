@@ -86,3 +86,8 @@ Plik `emiter.conf` jest w formacie JSON.
     }
 }
 ```
+## Podstawowe ustawienia (root)
+
+> DISCLAIMER: Niektóre ustawienia w pliku zostały pominięte. Są to ustawienia nieznaczące dla aktualnej wersji Emitera i pozostawione dla wsparcia starszych wersji
+
+
