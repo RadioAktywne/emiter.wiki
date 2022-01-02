@@ -19,7 +19,7 @@ Emiter składa się z kilku systemów zintegrowanych ze sobą:
 
 ## Instalacja
 
-tbd.
+Instrukcja instalacji dostępna na stronie [Instalacja](instalacja)
 
 ## Działanie systemu
 
